@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>HIMSS26 APAC – 한국 특별 참가 안내</title>
+<style>
+* { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; margin:0; padding:0; box-sizing:border-box; }
+@font-face { font-family:'Noto Sans KR'; font-weight:400; src:url('file:///usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'); }
+@font-face { font-family:'Noto Sans KR'; font-weight:700; src:url('file:///usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc'); }
+@font-face { font-family:'Montserrat'; font-weight:400; src:url('file:///usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'); }
+@font-face { font-family:'Montserrat'; font-weight:700; src:url('file:///usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'); }
+body { font-family:'Noto Sans KR','Montserrat',sans-serif; background:#EAEEF3; display:flex; justify-content:center; padding:0; }
+.page { width:860px; background:#fff; margin:0 auto; }
+.topbar { background:#fff; border-bottom:1px solid #D8E2EE; padding:0 40px; height:64px; display:flex; align-items:center; justify-content:space-between; }
+.topbar img { height:48px; display:block; mix-blend-mode:multiply; }
+.topbar-right { display:flex; flex-direction:column; align-items:flex-end; gap:2px; }
+.org-label { font-family:'Montserrat',sans-serif; font-size:10px; color:#7A8FA6; text-transform:uppercase; letter-spacing:1.5px; font-weight:600; }
+.org-name { font-family:'Montserrat',sans-serif; font-size:14px; font-weight:700; color:#0055A5; }
+.hero { background-color:#0A2B6E; padding:44px 40px 40px; }
+.hero-badge { display:inline-flex; align-items:center; gap:7px; background:rgba(255,255,255,0.10); border:1px solid rgba(255,255,255,0.20); border-radius:20px; padding:5px 14px 5px 10px; margin-bottom:18px; }
+.hero-dot { width:8px; height:8px; border-radius:50%; background:#00C4E0; }
+.hero-badge span { font-family:'Montserrat',sans-serif; font-size:11px; color:rgba(255,255,255,0.85); letter-spacing:1px; text-transform:uppercase; font-weight:600; }
+.hero-title { font-family:'Montserrat',sans-serif; font-size:36px; font-weight:900; color:#fff; line-height:1.15; margin-bottom:10px; }
+.accent { color:#00C4E0; }
+.hero-sub { font-size:13px; color:rgba(255,255,255,0.65); font-family:'Montserrat',sans-serif; letter-spacing:1.2px; text-transform:uppercase; margin-bottom:28px; }
+.hero-meta { display:flex; border-top:1px solid rgba(255,255,255,0.12); padding-top:20px; }
+.meta-item { flex:1; padding-right:24px; border-right:1px solid rgba(255,255,255,0.12); margin-right:24px; }
+.meta-item:last-child { border-right:none; margin-right:0; padding-right:0; }
+.meta-label { font-family:'Montserrat',sans-serif; font-size:10px; color:rgba(255,255,255,0.50); text-transform:uppercase; letter-spacing:1.5px; font-weight:600; margin-bottom:5px; }
+.meta-value { font-family:'Montserrat',sans-serif; font-size:14px; font-weight:700; color:#fff; }
+.meta-teal { font-family:'Montserrat',sans-serif; font-size:12px; font-weight:700; color:#00C4E0; line-height:1.5; }
+.themebar { background-color:#0055A5; padding:13px 40px; display:flex; align-items:center; gap:12px; }
+.tb-label { font-family:'Montserrat',sans-serif; font-size:10px; color:rgba(255,255,255,0.55); text-transform:uppercase; letter-spacing:2px; font-weight:600; white-space:nowrap; }
+.tb-sep { color:rgba(255,255,255,0.2); font-size:14px; }
+.tb-tags { display:flex; gap:8px; }
+.tb-tag { font-family:'Montserrat',sans-serif; font-size:12px; font-weight:700; color:#fff; background:rgba(255,255,255,0.12); border:1px solid rgba(255,255,255,0.25); border-radius:14px; padding:4px 14px; }
+.tb-desc { margin-left:auto; font-size:12px; color:rgba(255,255,255,0.6); font-style:italic; text-align:right; line-height:1.4; }
+.section { padding:36px 40px; }
+.section.alt { background-color:#F4F7FB; }
+.section + .section { border-top:1px solid #E4EBF3; }
+.sec-head { display:flex; align-items:center; gap:10px; margin-bottom:20px; }
+.sec-bar { width:4px; height:20px; background:#00C4E0; border-radius:2px; flex-shrink:0; }
+.sec-title { font-family:'Montserrat',sans-serif; font-size:12px; font-weight:700; color:#0055A5; text-transform:uppercase; letter-spacing:2px; }
+.sec-badge { margin-left:auto; background:#F59C00; color:#fff; font-family:'Montserrat',sans-serif; font-size:10px; font-weight:700; padding:3px 12px; border-radius:12px; text-transform:uppercase; }
+.about-row { display:flex; gap:24px; }
+.about-body { flex:1; font-size:13.5px; line-height:1.85; color:#3D4F63; }
+.about-body strong { color:#0A2B6E; font-weight:700; }
+.about-link { margin-top:14px; display:inline-block; }
+.about-link a { color:#0055A5; font-size:12.5px; font-family:'Montserrat',sans-serif; text-decoration:none; border-bottom:1px solid #00C4E0; padding-bottom:1px; }
+.callout { width:210px; flex-shrink:0; background:#EAF5FB; border-left:4px solid #00C4E0; border-radius:0 8px 8px 0; padding:18px; font-size:13px; line-height:1.75; color:#2C3E58; }
+.callout strong { color:#0055A5; }
+.pass-grid { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.card { background:#fff; border:1.5px solid #D5E3F0; border-radius:10px; overflow:hidden; }
+.card.feat { border-color:#0055A5; }
+.card-hdr { background-color:#F4F7FB; padding:14px 18px 12px; border-bottom:1px solid #D5E3F0; position:relative; }
+.card.feat .card-hdr { background-color:#0055A5; }
+.feat-ribbon { position:absolute; top:10px; right:14px; background:#F59C00; color:#fff; font-family:'Montserrat',sans-serif; font-size:10px; font-weight:700; padding:3px 10px; border-radius:10px; text-transform:uppercase; }
+.card-type { font-family:'Montserrat',sans-serif; font-size:10px; font-weight:600; color:#7A8FA6; text-transform:uppercase; letter-spacing:1.5px; margin-bottom:4px; }
+.card.feat .card-type { color:rgba(255,255,255,0.6); }
+.card-name { font-family:'Montserrat',sans-serif; font-size:15px; font-weight:800; color:#0A2B6E; line-height:1.2; }
+.card.feat .card-name { color:#fff; }
+.card-body { padding:16px 18px; }
+.price-table { width:100%; border-bottom:1px dashed #D5E3F0; padding-bottom:12px; margin-bottom:12px; }
+.price-table td { vertical-align:bottom; padding:0 4px 0 0; }
+.price-label { font-size:10px; color:#7A8FA6; font-family:'Montserrat',sans-serif; text-transform:uppercase; letter-spacing:1px; display:block; margin-bottom:2px; }
+.price-main { font-family:'Montserrat',sans-serif; font-size:28px; font-weight:900; color:#0055A5; line-height:1; }
+.price-strike { font-family:'Montserrat',sans-serif; font-size:16px; color:#9AAABB; text-decoration:line-through; font-weight:500; line-height:1; }
+.price-green { font-family:'Montserrat',sans-serif; font-size:24px; font-weight:900; color:#0D9E6A; line-height:1; }
+.price-arrow { font-size:20px; color:#C0CDD8; padding:0 8px; vertical-align:bottom; }
+.inclusions { list-style:none; }
+.inclusions li { display:flex; align-items:flex-start; gap:8px; font-size:12.5px; color:#3D4F63; line-height:1.4; margin-bottom:7px; }
+.chk { width:16px; height:16px; border-radius:50%; background-color:#00C4E0; display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; margin-top:1px; font-size:10px; color:#fff; font-weight:700; }
+.card-fn { font-size:11px; color:#9AAABB; font-style:italic; padding-top:8px; }
+.oa-cards { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:20px; }
+.oa-card { border:1.5px solid #D5E3F0; border-radius:10px; padding:16px 14px; background:#fff; border-top:3px solid #0055A5; }
+.oa-icon { font-size:22px; margin-bottom:8px; }
+.oa-title { font-family:'Montserrat',sans-serif; font-size:12px; font-weight:700; color:#0A2B6E; line-height:1.3; margin-bottom:6px; }
+.oa-desc { font-size:11.5px; color:#5A6E82; line-height:1.55; }
+.oa-desc strong { color:#0055A5; }
+.tier-wrap { border:1.5px solid #D5E3F0; border-radius:10px; overflow:hidden; }
+.tt { width:100%; border-collapse:collapse; font-size:12.5px; }
+.tt thead tr { background-color:#F4F7FB; }
+.tt thead th { padding:10px 14px; text-align:center; font-family:'Montserrat',sans-serif; font-size:10.5px; font-weight:700; color:#0055A5; text-transform:uppercase; letter-spacing:1px; border-bottom:2px solid #D5E3F0; }
+.tt thead th:first-child { text-align:left; color:#3D4F63; }
+.tt tbody tr { border-bottom:1px solid #EAF0F6; }
+.tt tbody tr:last-child { border-bottom:none; }
+.tt tbody td { padding:10px 14px; text-align:center; color:#3D4F63; }
+.tt tbody td:first-child { text-align:left; }
+.ty { color:#00C4E0; font-weight:700; font-family:'Montserrat',sans-serif; }
+.tv { color:#0055A5; font-weight:700; font-family:'Montserrat',sans-serif; font-size:13px; }
+.td { color:#C8D5E0; }
+.cta { background-color:#0A2B6E; border-radius:12px; padding:28px 32px; display:flex; gap:28px; align-items:center; }
+.cta-left { flex:1; }
+.cta-left h3 { font-family:'Montserrat',sans-serif; font-size:18px; font-weight:800; color:#fff; margin-bottom:8px; }
+.cta-left p { font-size:12.5px; color:rgba(255,255,255,0.68); line-height:1.7; }
+.cta-left p strong { color:#00C4E0; }
+.cta-right { background:rgba(255,255,255,0.07); border:1px solid rgba(255,255,255,0.15); border-radius:10px; padding:18px 22px; min-width:210px; flex-shrink:0; }
+.ct-lbl { font-family:'Montserrat',sans-serif; font-size:9px; text-transform:uppercase; letter-spacing:2px; color:rgba(255,255,255,0.4); margin-bottom:8px; }
+.ct-name { font-family:'Montserrat',sans-serif; font-size:16px; font-weight:800; color:#fff; margin-bottom:2px; }
+.ct-title { font-size:12px; color:#00C4E0; font-weight:600; margin-bottom:10px; }
+.ct-email { font-size:12px; color:rgba(255,255,255,0.65); }
+.footer { background-color:#F4F7FB; border-top:1px solid #D8E2EE; padding:12px 40px; display:flex; align-items:center; justify-content:space-between; }
+.footer p { font-size:10.5px; color:#9AAABB; font-family:'Montserrat',sans-serif; }
+.footer-link a { color:#0055A5; font-size:10.5px; font-family:'Montserrat',sans-serif; text-decoration:none; font-weight:700; }
+</style>
+</head>
+<body><div class="page">
+
+<div class="topbar">
+  <img src="data:image/jpeg;base64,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ubrCw8TFxsfIycrS09TV1tfY2drh4uPk5ebn6Onq8fLz9PX29/j5+v/EAB8BAAMBAQEBAQEBAQEAAAAAAAABAgMEBQYHCAkKC//EALURAAIBAgQEAwQHBQQEAAECdwABAgMRBAUhMQYSQVEHYXETIjKBCBRCkaGxwQkjM1LwFWJy0QoWJDThJfEXGBkaJicoKSo1Njc4OTpDREVGR0hJSlNUVVZXWFlaY2RlZmdoaWpzdHV2d3h5eoKDhIWGh4iJipKTlJWWl5iZmqKjpKWmp6ipqrKztLW2t7i5usLDxMXGx8jJytLT1NXW19jZ2uLj5OXm5+jp6vLz9PX29/j5+v/aAAwDAAABEQIRAD8A9VooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooASiozcQLKLdpUErDIjLDeRzyBnPaszU7XVZr2F7ORliAXO19oUgkksO4xj1qow5nZtRur3ZnUq8kW4xc7SSajvuXr6+g0+Hzp8kFgoC8sSecckenrT7e5juYFuYslHXI4+bjjGPWkurW3vIjDcLvTOcZIIPqCMEU+GGOCNYolCogwoHQAUe7yrfmvv0sNKp7R6r2fKrLrzX/Io6Vq/9ptKPK8vy9pBzuBDZxngYPHSpptUtYLtLKQkSSYA4+UFvugn3qaFrZ9/2cocN8/llThu+cd6bJZWslwl08YMqfdY9fb6+3pTbhzu8WlbRX62Iiqvs4pTjKXNrK2jV3e1vInpao6rBfT24Wwfy3DgtyUJXnoRnvzVqIvFCn2hgXVF8x+ik45PbvU8vup3Tbb06otT9+UWmlFJ8z2d73+4lopAQRkHIPQ0tIsKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigBKikubaF1jllRHf7qsyqx7cAnJqWsnUdDGoXS3Am2KVCuuNxIB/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DJGUCbv3ZB5zj1rM0jW5726NtcIo3AsjJkYx2OSa1HlmW5ihWEtG6sXlDABMdBjqc0q/tHUfMlGXL0tt11vqPCKiqKUJSnH2m7TbUrq2iWi/4dk39aiukuHt3W1cRykfI5G4A/Q5H6H6GkvLNL2A28pYKxUkqdp+Ug1PistrNau/VaaWt6+ljpd5c0WrJrSSeut77bW0s79RkKyrEizMHkCgOwGATjk4+tPo5opDStp2QtFFFAwooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigCN4kkUpIodT1Dcg/gaDFGYzEVBQrtK4+XGMYx6Yp+KMUCsira6bZWTl7aLYzDBYlmOOuBuJwPpVmloxTcnJ3k233erFGEYK0YqK7JJL7kLRRRSKCiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooAKKKKACiiigAooooA/9k=" alt="HIMSS">
+  <div class="topbar-right">
+    <div class="org-label">주관</div>
+    <div class="org-name">HIMSS APAC</div>
+  </div>
+</div>
+
+<div class="hero">
+  <div class="hero-badge"><div class="hero-dot"></div><span>한국 특별 참가 안내 · Korean Delegation Program</span></div>
+  <div class="hero-title">HIMSS<span class="accent">26</span> APAC Health Conference &amp; Exhibition</div>
+  <div class="hero-sub">Co-hosted with SingHealth &nbsp;|&nbsp; Singapore</div>
+  <div class="hero-meta">
+    <div class="meta-item"><div class="meta-label">일정</div><div class="meta-value">August 23–25, 2026</div></div>
+    <div class="meta-item"><div class="meta-label">장소</div><div class="meta-teal">Marina Bay Sands<br>Expo &amp; Convention</div></div>
+    <div class="meta-item"><div class="meta-label">형식</div><div class="meta-value">Conference + Exhibition</div></div>
+    <div class="meta-item"><div class="meta-label">공동 주관</div><div class="meta-value">SingHealth</div></div>
+  </div>
+</div>
+
+<div class="themebar">
+  <div class="tb-label">2026 Theme</div><div class="tb-sep">|</div>
+  <div class="tb-tags"><div class="tb-tag">Trust</div><div class="tb-tag">Intelligence</div><div class="tb-tag">Agility</div></div>
+  <div class="tb-desc">AI 야망에서 근거 기반 실행으로 — 디지털 헬스의 미래를 설계합니다</div>
+</div>
+
+<div class="section">
+  <div class="sec-head"><div class="sec-bar"></div><div class="sec-title">컨퍼런스 소개</div></div>
+  <div class="about-row">
+    <div class="about-body">
+      <strong>HIMSS26 APAC</strong>는 아시아-태평양 지역 의료기관 리더, 정부 정책 입안자, 임상가, 혁신기업 및 기술 파트너가 한자리에 모이는 아시아 최대 규모의 디지털 헬스 컨퍼런스입니다. 올해 행사는 <strong>싱가포르 SingHealth와의 공동 주관</strong>으로 개최되며, 핵심 테마인 <strong>Trust(신뢰) · Intelligence(지능) · Agility(민첩성)</strong>를 중심으로 보건의료 시스템이 AI의 가능성을 현실의 근거 기반 실행으로 전환하는 전략을 집중 탐구합니다.
+        <br><br>
+        주요 프로그램으로는 글로벌 의료 리더들의 <strong>기조 강연</strong>, 디지털 전환·사이버보안·AI 거버넌스를 다루는 <strong>전문가 교육 세션</strong>, <strong>CXO AI Summit</strong>(C-suite 리더 대상 전략 포럼), <strong>Executive Summit</strong>(초청 기반 고위 리더십 네트워킹), 현지 <strong>병원 견학</strong>, 그리고 글로벌 헬스테크 기업들이 참여하는 <strong>전시회</strong>가 포함됩니다. 한국 의료기관에게는 HIMSS APAC 네트워크를 통한 글로벌 벤치마킹과 국제 파트너십 구축의 핵심 플랫폼입니다.
+      <div class="about-link">&#128279; <a href="https://www.himss.org/events-overview/apac-conference-and-exhibition/">https://www.himss.org/events-overview/apac-conference-and-exhibition/</a></div>
+    </div>
+    <div class="callout">
+      <strong>HIMSS</strong>는 한국 의료기관을 위한 단체 참가 및 특별 프로그램을 운영합니다.<br><br>OA 프로그램을 통해 <strong>우선 등록 · 회원 할인 · 병원 투어</strong> 등 특별 혜택을 받으실 수 있습니다.
+    </div>
+  </div>
+</div>
+
+<div class="section alt">
+  <div class="sec-head"><div class="sec-bar"></div><div class="sec-title">참가 패스 구성</div><div class="sec-badge">&#127472;&#127479; Korea Special Conditions</div></div>
+  <div class="pass-grid">
+    <div class="card">
+      <div class="card-hdr">
+        <div class="card-type">Conference Pass Only</div>
+        <div class="card-name">컨퍼런스 패스</div>
+      </div>
+      <div class="card-body">
+        <table class="price-table"><tr>
+          <td><span class="price-label">얼리버드</span><span class="price-strike">$655</span></td>
+          <td class="price-arrow">&#8594;</td>
+          <td><span class="price-label">HIMSS 회원가</span><span class="price-green">$589.50</span></td>
+        </tr></table>
+        <ul class="inclusions">
+          <li><span class="chk">&#10003;</span>HCP 본 컨퍼런스 전일 참가</li>
+          <li><span class="chk">&#10003;</span>HIMSS 정회원 10% 할인 적용</li>
+        </ul>
+        <div class="card-fn">※ 비회원 얼리버드가 $655</div>
+      </div>
+    </div>
+    <div class="card feat">
+      <div class="card-hdr">
+        <div class="feat-ribbon">BEST VALUE</div>
+        <div class="card-type">Bundle Pass A</div>
+        <div class="card-name">번들 패스 A</div>
+      </div>
+      <div class="card-body">
+        <table class="price-table"><tr>
+          <td><span class="price-label">개별 구매</span><span class="price-strike">$1,055</span></td>
+          <td class="price-arrow">&#8594;</td>
+          <td><span class="price-label">번들 특가</span><span class="price-main">$800</span></td>
+        </tr></table>
+        <ul class="inclusions">
+          <li><span class="chk">&#10003;</span>HCP 본 컨퍼런스 전일 참가</li>
+          <li><span class="chk">&#10003;</span>CXO AI Summit 참가</li>
+          <li><span class="chk">&#10003;</span>네트워킹 이벤트 참가</li>
+        </ul>
+        <div class="card-fn">※ 개별 구매 시 $655 + USD200 + USD200</div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-hdr">
+        <div class="card-type">Bundle Pass B &#183; Hospital Tour &#215;1</div>
+        <div class="card-name">번들 패스 B</div>
+      </div>
+      <div class="card-body">
+        <table class="price-table"><tr>
+          <td><span class="price-label">번들 특가</span><span class="price-main">$900</span></td>
+        </tr></table>
+        <ul class="inclusions">
+          <li><span class="chk">&#10003;</span>번들 A 전체 포함</li>
+          <li><span class="chk">&#10003;</span>싱가포르 병원 견학 1회</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-hdr">
+        <div class="card-type">Bundle Pass C &#183; Hospital Tour &#215;2</div>
+        <div class="card-name">번들 패스 C</div>
+      </div>
+      <div class="card-body">
+        <table class="price-table"><tr>
+          <td><span class="price-label">번들 특가</span><span class="price-main">$1,000</span></td>
+        </tr></table>
+        <ul class="inclusions">
+          <li><span class="chk">&#10003;</span>번들 A 전체 포함</li>
+          <li><span class="chk">&#10003;</span>싱가포르 병원 견학 2회</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="section">
+  <div class="sec-head"><div class="sec-bar"></div><div class="sec-title">Organizational Affiliated Program — 함께 혜택 제공</div></div>
+  <div class="oa-cards">
+    <div class="oa-card"><div class="oa-icon">&#127915;</div><div class="oa-title">APAC 컨퍼런스 무료 등록</div><div class="oa-desc">티어별 <strong>2~12+매</strong> 무료 등록권</div></div>
+    <div class="oa-card"><div class="oa-icon">&#128101;</div><div class="oa-title">개인 멤버십 무제한</div><div class="oa-desc">임직원 <strong>무제한</strong> HIMSS 회원 가입</div></div>
+    <div class="oa-card"><div class="oa-icon">&#128218;</div><div class="oa-title">온라인 학습 60만 시간</div><div class="oa-desc">구현 가이드·툴킷·백서 <strong>무제한</strong></div></div>
+    <div class="oa-card"><div class="oa-icon">&#127942;</div><div class="oa-title">자격증 시험 할인</div><div class="oa-desc">CPHIMS · CAHIMS · CPDHTS <strong>할인</strong></div></div>
+  </div>
+  <div class="tier-wrap">
+    <table class="tt">
+      <thead><tr>
+        <th style="text-align:left">혜택 항목</th>
+        <th>ASSOCIATE</th><th>PIONEER</th><th>PRINCIPAL</th><th>EXECUTIVE</th>
+      </tr></thead>
+      <tbody>
+        <tr><td>개인 멤버십</td><td class="ty">Unlimited</td><td class="ty">Unlimited</td><td class="ty">Unlimited</td><td class="ty">Unlimited</td></tr>
+        <tr><td>APAC 컨퍼런스 무료 등록</td><td class="tv">2–3석</td><td class="tv">4–7석</td><td class="tv">8–11석</td><td class="tv">12석+</td></tr>
+        <tr><td>로드쇼 & 웨비나 참가</td><td class="ty">&#10003;</td><td class="ty">&#10003;</td><td class="ty">&#10003;</td><td class="ty">&#10003;</td></tr>
+        <tr><td>HIMSS 국제 행사 할인</td><td class="ty">&#10003;</td><td class="ty">&#10003;</td><td class="ty">&#10003;</td><td class="ty">&#10003;</td></tr>
+        <tr><td>Healthcare IT News 인터뷰</td><td class="td">—</td><td class="td">—</td><td class="tv">1회</td><td class="tv">2회</td></tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<div class="section">
+  <div class="cta">
+    <div class="cta-left">
+      <h3>지금 바로 등록 문의하세요</h3>
+      <p>HIMSS26 APAC 한국 단체 참가 신청 및 OA 프로그램 문의는 <strong>HIMSS 한국 담당자</strong>에게 연락 주세요.<br>
+      컨퍼런스 패스의 <strong>할인 및 OA 프로그램 혜택</strong>을 받으세요.</p>
+    </div>
+    <div class="cta-right">
+      <div class="ct-lbl">Contact</div>
+      <div class="ct-name">김 지 혜</div>
+      <div class="ct-title">한국 지사장, HIMSS</div>
+      <div class="ct-email">jkim@himss.org</div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  <p>&#169; 2026 HIMSS. All rights reserved.</p>
+  <div class="footer-link"><a href="https://www.himss.org/events-overview/apac-conference-and-exhibition/">https://www.himss.org/events-overview/apac-conference-and-exhibition/</a></div>
+</div>
+
+</div></body></html>
